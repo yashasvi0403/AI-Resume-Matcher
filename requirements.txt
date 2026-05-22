@@ -1,0 +1,7 @@
+streamlit
+plotly
+pdfplumber
+python-docx
+reportlab
+groq
+python-dotenv
